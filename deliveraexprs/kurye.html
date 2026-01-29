@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Delivera Kurye | Saha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="kuryeSistemiBaslat()">
+    <div id="kuryeLogin" class="container">
+        <div class="logo">DELIVERA</div>
+        <div class="card">
+            <input type="text" id="loginID" placeholder="Kurye ID giriniz">
+            <button onclick="kuryeGiris()" class="btn-orange">BAĞLAN</button>
+        </div>
+    </div>
+
+    <div id="kuryePanel" class="container" style="display:none;">
+        <div class="logo">DELIVERA <span>AKTİF SAHA</span></div>
+        <h2 id="kName" style="text-align:center; color:var(--orange)">-</h2>
+
+        <div id="hedefBox" class="card" style="display:none; border:2px solid var(--orange); background: rgba(255, 107, 0, 0.1);">
+            <h4 style="margin:0; color:var(--orange)">🎯 YENİ HEDEF GELDİ</h4>
+            <p style="font-size:12px; margin:10px 0;">Yönetici tarafından yeni bir nokta atandı.</p>
+            <button onclick="navigasyonAc()" class="btn-orange" style="background:#007bff">NAVİGASYONU BAŞLAT</button>
+            <button onclick="hedefKapat()" class="btn-orange" style="background:#333; margin-top:5px;">HEDEFİ TEMİZLE</button>
+        </div>
+
+        <div class="card" style="text-align:center">
+            <p style="color:#888; font-size:0.8rem">GÜNCEL DÜKKANA MESAFE</p>
+            <div id="mText" style="font-size:3.5rem; font-weight:900; color:var(--orange)">0m</div>
+        </div>
+
+        <button id="vGiris" onclick="vGiris()" class="btn-orange">VARDİYAYI BAŞLAT</button>
+        <button id="vCikis" onclick="vCikis()" class="btn-orange" style="display:none; background:#d63031">MESAİYİ BİTİR</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

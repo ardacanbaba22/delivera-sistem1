@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Delivera Admin | Kontrol Paneli</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="adminBaslat()">
+    <div class="container">
+        <div class="logo">DELIVERA <span>YÖNETİCİ PANELİ</span></div>
+        
+        <div class="card orange-glow">
+            <h3>🚀 HIZLI KONUM GÖNDER</h3>
+            <p style="font-size:11px; color:#888; margin-bottom:10px;">Kuryeyi listeden seçin ve koordinatları elinizle girin.</p>
+            
+            <select id="kuryeGondericiSecici">
+                <option value="">-- Kurye Seç --</option>
+            </select>
+
+            <div class="flex-row">
+                <input type="text" id="gLat" placeholder="Enlem (Lat)">
+                <input type="text" id="gLng" placeholder="Boylam (Lng)">
+            </div>
+            <button onclick="seciliKuryeyeGonder()" class="btn-orange">KONUMU ŞİMDİ GÖNDER</button>
+        </div>
+
+        <div class="card">
+            <h3>🏢 ANA MERKEZ / DÜKKAN AYARI</h3>
+            <div class="flex-row">
+                <input type="text" id="mLat" placeholder="Dükkan Enlem">
+                <input type="text" id="mLng" placeholder="Dükkan Boylam">
+            </div>
+            <button onclick="merkezGuncelle()" class="btn-orange" style="background:#444">DÜKKAN KONUMUNU GÜNCELLE</button>
+        </div>
+
+        <div class="card">
+            <h3>📍 SAHADAKİ KURİYELER</h3>
+            <div id="tumKuryelerListesi">Kurye bekleniyor...</div>
+        </div>
+
+        <div class="card">
+            <h3>🕒 MESAİ KAYITLARI (LOG)</h3>
+            <div id="mesaiKayitlari" class="log-container"></div>
+        </div>
+
+        <div class="card">
+            <h3>👤 YENİ KURYE EKLE</h3>
+            <input type="text" id="kAd" placeholder="Kurye Adı">
+            <input type="text" id="kID" placeholder="ID (Örn: 01)">
+            <button onclick="adminKuryeEkle()" class="btn-orange" style="background:#222">SİSTEME KAYDET</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
